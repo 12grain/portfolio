@@ -18,7 +18,7 @@
 ## 🗺 아키텍처
 
 <!-- TODO: 아키텍처 이미지를 docs/images/aws-architecture.png 로 넣고 아래 주석 해제 -->
-<!-- ![AWS 아키텍처](../docs/images/aws-architecture.png) -->
+![AWS 아키텍처](../docs/images/aws-architecture.png) 
 
 | VPC | CIDR | 구성 |
 |---|---|---|
