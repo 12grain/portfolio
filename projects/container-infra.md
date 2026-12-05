@@ -20,8 +20,8 @@
 <!-- TODO: 이미지 2장 추천 → docs/images/ 에 넣고 주석 해제
   (1) 구축 : Dockerfile → Registry → 컨테이너 / NFS
   (2) 보안 : 외부망 — FortiGate — FortiWeb — 내부 서버, Snort 미러링 -->
-<!-- ![구축 아키텍처](../docs/images/container-build.png) -->
-<!-- ![보안 아키텍처](../docs/images/container-security.png) -->
+  ![구축 아키텍처](../docs/images/container-build.png) 
+  ![보안 아키텍처](../docs/images/container-security.png) 
 
 <br />
 
