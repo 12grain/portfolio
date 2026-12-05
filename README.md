@@ -1,6 +1,6 @@
 # 📜 유지나 포트폴리오
 
-> 유지나 (Jina Yoo) · 네트워크 / 클라우드 보안 엔지니어 지망
+> 유지나 (Jina Yoo) · 네트워크 / 클라우드 보안 / 엔지니어 지망
 
 <br />
 
@@ -44,7 +44,7 @@
 > - Skill : AWS (VPC, EC2, S3, CloudFront, Route 53, ACM, RAM, CloudWatch, WAF)
 > - 💡 하이라이트 : 본사·지사가 **하나의 도메인**을 쓰도록 VPC Origin + RAM으로 지사 리소스를 본사 CloudFront에 통합
 >
-> [📖 프로젝트 상세 설명](projects/aws-hybrid-cloud.md) · [📄 구축 보고서](TODO-구글드라이브-링크) · [📄 보안 진단 보고서](TODO-구글드라이브-링크)
+> [📖 프로젝트 상세 설명](projects/aws-hybrid-cloud.md) · [📄 구축 보고서](https://drive.google.com/file/d/1dvDa6eo6lItXeg9p9NTkOhk9NvLGuIpM/view?usp=sharing) · [📄 보안 진단 보고서](https://drive.google.com/file/d/128O6Knuw5u_dQCc4zuhHrzSc4DCPVNzv/view?usp=sharing)
 
 <br />
 
@@ -57,7 +57,9 @@
 > - Skill : Docker, Docker Compose, Registry, NFS, Sendmail, FortiGate, FortiWeb, Snort, Nessus
 > - 💡 하이라이트 : FortiGate DoS 정책을 공격 테스트로 검증하면서 **세션 제한과 DoS 임계값의 판정 기준 차이**를 직접 밝혀냄
 >
-> [📖 프로젝트 상세 설명](projects/container-infra.md) · [📄 구축 보고서](TODO-구글드라이브-링크) · [📄 보안 진단 보고서](TODO-구글드라이브-링크)
+> [📖 프로젝트 상세 설명](projects/container-infra.md) · [📄 구축 보고서](https://drive.google.com/file/d/1PWp8fvXYdHleVWVeEkPXutu1muTnFBOw/view?usp=sharing
+) · [📄 보안 진단 보고서](https://drive.google.com/file/d/1u5e4TybnmtveJlseaByB7fCmyKFw8Sy9/view?usp=sharing
+)
 
 <br />
 
