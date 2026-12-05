@@ -90,5 +90,5 @@
 
 # 📞 Contact
 
-- 이메일 : <!-- TODO -->
+- 이메일 : jina036050@gmail.com
 - 깃허브 : [github.com/12grain](https://github.com/12grain)
