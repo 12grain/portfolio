@@ -11,7 +11,7 @@
 | 인원 | 5명 (KDT 클라우드 보안 과정 팀 프로젝트) |
 | 내 역할 | **Docker 이미지 빌드·Compose·Registry 전담**, NFS 서버, Email 서버<br>**FortiGate·FortiWeb 구축 및 정책 검증**, Snort 탐지 검증, Nessus 진단 환경 구성, Docker 보안 진단 (체크리스트 1–12번) |
 | 사용 기술 | Docker, Docker Compose, Docker Registry, Kubernetes, NFS, Sendmail, CentOS Stream 9, VMware<br>FortiGate 7.4, FortiWeb 7.4, Snort, Nessus, Kali Linux, hping3 |
-| 자료 | [📄 구축 보고서](TODO-구글드라이브-링크) · [📄 보안 진단 보고서](TODO-구글드라이브-링크) |
+| 자료 | [📄 구축 보고서](https://drive.google.com/file/d/1PWp8fvXYdHleVWVeEkPXutu1muTnFBOw/view?usp=sharing) · [📄 보안 진단 보고서](https://drive.google.com/file/d/1u5e4TybnmtveJlseaByB7fCmyKFw8Sy9/view?usp=sharing) |
 
 <br />
 
