@@ -11,7 +11,7 @@
 | 인원 | 5명 (KDT 클라우드 보안 과정 팀 프로젝트) |
 | 내 역할 | **본사–지사 하이브리드 클라우드 연계 전체**, S3 정적 리소스 연결, CloudWatch<br>본사 **보안그룹·NACL** 설계, **WAF** 공격 차단 검증 및 로그 분석 |
 | 사용 기술 | AWS VPC, EC2, ALB, S3, CloudFront, Route 53, ACM, AWS RAM, VPC Peering, CloudWatch, WAF |
-| 자료 | [📄 구축 보고서](TODO-구글드라이브-링크) · [📄 보안 진단 보고서](TODO-구글드라이브-링크) |
+| 자료 | [📄 구축 보고서](https://drive.google.com/file/d/1dvDa6eo6lItXeg9p9NTkOhk9NvLGuIpM/view?usp=sharing) · [📄 보안 진단 보고서](https://drive.google.com/file/d/128O6Knuw5u_dQCc4zuhHrzSc4DCPVNzv/view?usp=sharing) |
 
 <br />
 
