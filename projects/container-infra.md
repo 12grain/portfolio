@@ -7,7 +7,7 @@
 
 | 항목 | 내용 |
 |---|---|
-| 기간 | <!-- TODO --> |
+| 기간 | 2026.11 ~ 2026.12 (구축 11월 · 보안 진단 12월) |
 | 인원 | 5명 (KDT 클라우드 보안 과정 팀 프로젝트) |
 | 내 역할 | **Docker 이미지 빌드·Compose·Registry 전담**, NFS 서버, Email 서버<br>**FortiGate·FortiWeb 구축 및 정책 검증**, Snort 탐지 검증, Nessus 진단 환경 구성, Docker 보안 진단 (체크리스트 1–12번) |
 | 사용 기술 | Docker, Docker Compose, Docker Registry, Kubernetes, NFS, Sendmail, CentOS Stream 9, VMware<br>FortiGate 7.4, FortiWeb 7.4, Snort, Nessus, Kali Linux, hping3 |
@@ -17,11 +17,8 @@
 
 ## 🗺 아키텍처
 
-<!-- TODO: 이미지 2장 추천 → docs/images/ 에 넣고 주석 해제
-  (1) 구축 : Dockerfile → Registry → 컨테이너 / NFS
-  (2) 보안 : 외부망 — FortiGate — FortiWeb — 내부 서버, Snort 미러링 -->
-  ![구축 아키텍처](../docs/images/container-build.png) 
-  ![보안 아키텍처](../docs/images/container-security.png) 
+![구축 아키텍처](../docs/images/container-build.png)
+![보안 아키텍처](../docs/images/container-security.png)
 
 <br />
 

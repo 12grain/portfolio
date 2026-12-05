@@ -7,7 +7,7 @@
 
 | 항목 | 내용 |
 |---|---|
-| 기간 | <!-- TODO --> |
+| 기간 | KDT 과정 중 수행 (구축 20일 · 보안 진단 18일) |
 | 인원 | 5명 (KDT 클라우드 보안 과정 팀 프로젝트) |
 | 내 역할 | **본사–지사 하이브리드 클라우드 연계 전체**, S3 정적 리소스 연결, CloudWatch<br>본사 **보안그룹·NACL** 설계, **WAF** 공격 차단 검증 및 로그 분석 |
 | 사용 기술 | AWS VPC, EC2, ALB, S3, CloudFront, Route 53, ACM, AWS RAM, VPC Peering, CloudWatch, WAF |
@@ -17,8 +17,7 @@
 
 ## 🗺 아키텍처
 
-<!-- TODO: 아키텍처 이미지를 docs/images/aws-architecture.png 로 넣고 아래 주석 해제 -->
-![AWS 아키텍처](../docs/images/aws-architecture.png) 
+![AWS 아키텍처](../docs/images/aws-architecture.png)
 
 | VPC | CIDR | 구성 |
 |---|---|---|

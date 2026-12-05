@@ -1,6 +1,6 @@
 # 📜 유지나 포트폴리오
 
-> 유지나 (Jina Yoo) · 네트워크 / 클라우드 / 보안 엔지니어 지망
+> 유지나 (Jina Yoo) · 네트워크 / 클라우드 보안 엔지니어 지망
 
 <br />
 
@@ -39,12 +39,12 @@
 
 > 조달청 인프라를 AWS 본사·지사 환경으로 전환하고 보안 진단까지 수행 _(KDT 클라우드 보안 과정 · 5인 팀 프로젝트)_
 >
-> - 기간 : <!-- TODO --> 
+> - 기간 : KDT 과정 중 수행 (구축 20일 · 보안 진단 18일)
 > - 핵심 역할 : **본사–지사 하이브리드 클라우드 연계 전체** (CloudFront · VPC Origin · AWS RAM · Route 53 · VPC 피어링), S3 정적 리소스 연결, CloudWatch, 보안그룹 · NACL, WAF 검증
 > - Skill : AWS (VPC, EC2, S3, CloudFront, Route 53, ACM, RAM, CloudWatch, WAF)
 > - 💡 하이라이트 : 본사·지사가 **하나의 도메인**을 쓰도록 VPC Origin + RAM으로 지사 리소스를 본사 CloudFront에 통합
 >
-> [📖 프로젝트 상세 설명](projects/aws-hybrid-cloud.md) · [📄 구축 보고서](https://drive.google.com/file/d/1hS702sRsLoGcM5zuJJe804Uw-Tm-XT1e/view?usp=sharing) · [📄 보안 진단 보고서](https://drive.google.com/file/d/1nfenjxCaQjEntsBbynC3HcxlOpskumsQ/view?usp=sharing)
+> [📖 프로젝트 상세 설명](projects/aws-hybrid-cloud.md) · [📄 구축 보고서](TODO-구글드라이브-링크) · [📄 보안 진단 보고서](TODO-구글드라이브-링크)
 
 <br />
 
@@ -52,12 +52,12 @@
 
 > 온프레미스 서버 5종을 Docker 컨테이너로 전환하고 방화벽 · IDS · WAF 구축 후 보안 진단 _(KDT 클라우드 보안 과정 · 5인 팀 프로젝트)_
 >
-> - 기간 : <!-- TODO -->
+> - 기간 : 2026.11 ~ 2026.12 (구축 11월 · 보안 진단 12월)
 > - 핵심 역할 : **Docker 이미지 빌드 · Compose · Registry 전담**, NFS 서버, Email 서버, **FortiGate · FortiWeb 구축 및 정책 검증**, Snort 탐지 검증, Docker 보안 진단
 > - Skill : Docker, Docker Compose, Registry, NFS, Sendmail, FortiGate, FortiWeb, Snort, Nessus
 > - 💡 하이라이트 : FortiGate DoS 정책을 공격 테스트로 검증하면서 **세션 제한과 DoS 임계값의 판정 기준 차이**를 직접 밝혀냄
 >
-> [📖 프로젝트 상세 설명](projects/container-infra.md) · [📄 구축 보고서](https://drive.google.com/file/d/1PWp8fvXYdHleVWVeEkPXutu1muTnFBOw/view?usp=sharing) · [📄 보안 진단 보고서](https://drive.google.com/file/d/1u5e4TybnmtveJlseaByB7fCmyKFw8Sy9/view?usp=sharing)
+> [📖 프로젝트 상세 설명](projects/container-infra.md) · [📄 구축 보고서](TODO-구글드라이브-링크) · [📄 보안 진단 보고서](TODO-구글드라이브-링크)
 
 <br />
 
@@ -88,5 +88,5 @@
 
 # 📞 Contact
 
-- 이메일 : <jina036050@gmail.com>
+- 이메일 : <!-- TODO -->
 - 깃허브 : [github.com/12grain](https://github.com/12grain)
