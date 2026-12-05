@@ -58,9 +58,7 @@
 > - Skill : Docker, Docker Compose, Registry, NFS, Sendmail, FortiGate, FortiWeb, Snort, Nessus
 > - 💡 하이라이트 : FortiGate DoS 정책을 공격 테스트로 검증하면서 **세션 제한과 DoS 임계값의 판정 기준 차이**를 직접 밝혀냄
 >
-> [📖 프로젝트 상세 설명](projects/container-infra.md) · [📄 구축 보고서](https://drive.google.com/file/d/1PWp8fvXYdHleVWVeEkPXutu1muTnFBOw/view?usp=sharing
-) · [📄 보안 진단 보고서](https://drive.google.com/file/d/1u5e4TybnmtveJlseaByB7fCmyKFw8Sy9/view?usp=sharing
-)
+> [📖 프로젝트 상세 설명](projects/container-infra.md) · [📄 구축 보고서](https://drive.google.com/file/d/1PWp8fvXYdHleVWVeEkPXutu1muTnFBOw/view?usp=sharing) · [📄 보안 진단 보고서](https://drive.google.com/file/d/1u5e4TybnmtveJlseaByB7fCmyKFw8Sy9/view?usp=sharing)
 
 <br />
 
