@@ -20,7 +20,9 @@
 | **Cloud** | AWS (VPC, EC2, S3, CloudFront, Route 53, ACM, RAM, CloudWatch, WAF) |
 | **Container** | Docker, Docker Compose, Docker Registry, Kubernetes, NFS |
 | **Security** | FortiGate (NGFW), FortiWeb (WAF), Snort (IDS), Nessus, Kali Linux |
-| **OS / Etc** | Linux (CentOS Stream 9), VMware, Sendmail, Git, Unity (C#) · Photon PUN 2 |
+| **Server** | Linux (Nginx, Apache, MariaDB, firewalld, Sendmail), Windows Server (IIS, DHCP, DNS, POP3) |
+| **Network** | Cisco IOS (정적 NAT · HSRP 연동), EVE-NG |
+| **OS / Etc** | CentOS Stream 9, Windows Server 2008 R2 / 2003, VMware, Git, Unity (C#) · Photon PUN 2 |
 
 <br />
 
@@ -62,7 +64,33 @@
 
 <br />
 
-## 3. ♟️ PHALANX : 실시간 온라인 변형 체스
+## 3. 🐧 온프레미스 리눅스 서버 이전
+
+> Windows Server 라이선스 종료에 대응해 내부망 핵심 서비스를 CentOS Stream 9 기반으로 전환 _(KDT 클라우드 보안 과정 · 5인 팀 프로젝트)_
+>
+> - 기간 : 2026.09 (5일)
+> - 핵심 역할 : **Intranet 서버 구축 전담** (Nginx · Name-based Virtual Host · MariaDB 연동 · firewalld 접근 통제)
+> - Skill : CentOS Stream 9, Nginx, MariaDB, firewalld, VMware, EVE-NG
+> - 💡 하이라이트 : firewalld 전용 zone으로 **내부망(10.1.0.0/16)만** Intranet에 접근하도록 통제하고, 외부망 PC에서 차단되는 것까지 검증
+>
+> [📖 프로젝트 상세 설명](projects/linux-server.md) · [📄 구축 보고서](TODO-구글드라이브-링크)
+
+<br />
+
+## 4. 🪟 온프레미스 내부망 구축 (Windows Server)
+
+> VLAN 망 분리 · HSRP 게이트웨이 이중화 내부망 위에 Windows Server 기반 핵심 서비스 구축 _(KDT 클라우드 보안 과정 · 5인 팀 프로젝트)_
+>
+> - 기간 : 2026.08 (5일)
+> - 핵심 역할 : **네트워크 서비스 전담** — DHCP · DNS · Web · FTP · Intranet · Email 서버 구축 및 네트워크 연동
+> - Skill : Windows Server 2008 R2 / 2003, IIS, DHCP, DNS, POP3 / SMTP, Cisco IOS (NAT · HSRP), EVE-NG
+> - 💡 하이라이트 : 게이트웨이가 2대(HSRP)인 환경에서 **정적 NAT를 HSRP와 연동**해 외부에서 웹 서버에 접속하지 못하던 문제 해결
+>
+> [📖 프로젝트 상세 설명](projects/windows-server.md) · [📄 구축 보고서](TODO-구글드라이브-링크)
+
+<br />
+
+## 5. ♟️ PHALANX : 실시간 온라인 변형 체스
 
 > Unity + Photon PUN 2 기반 1:1 실시간 대전 체스 _(5인 팀 프로젝트)_ <!-- TODO: 동아리명 -->
 >
@@ -84,6 +112,7 @@
 | Container | FortiGate DoS 테스트에서 SYN이 **10여 개만** 도달 | 세션 제한을 끄고 재검증 → 세션 수 제한과 DoS 임계값이 별개로 동작함을 확인 |
 | Container | 같은 대역 VM 간 **메일 송수신 실패** | Sendmail `/etc/mail/access`에 VM 대역 릴레이 허용 추가 |
 | Container | 팀원 PC에서 내 VM을 **Nessus로 진단할 수 없음** | 내 VM에 Nessus 설치 + FortiGate 포트포워딩으로 웹 콘솔 접근 제공 |
+| Windows | 외부 PC에서 **Web 서버 접속 불가** | 정적 NAT(80 · 443 → 192.168.2.200)를 HSRP 그룹과 연동해 Active 게이트웨이에서만 변환되도록 구성 |
 
 <br />
 
