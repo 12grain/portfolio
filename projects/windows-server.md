@@ -11,7 +11,7 @@
 | 인원 | 5명 (KDT 클라우드 보안 과정 팀 프로젝트) |
 | 내 역할 | **네트워크 애플리케이션 · 서비스 전담**<br>DHCP · DNS · Web · FTP · Intranet · Email 서버 구축 및 네트워크 연동 |
 | 사용 기술 | Windows Server 2008 R2 / 2003, IIS, DHCP, DNS, POP3 / SMTP, Outlook<br>Cisco IOS (NAT · HSRP), EVE-NG, VMware Workstation 16 |
-| 자료 | [📄 구축 보고서](TODO-구글드라이브-링크) |
+| 자료 | [📄 구축 보고서](https://drive.google.com/file/d/1rM9BhMGKCEsOZT_IK7qWK92JdFI4Zek0/view?usp=sharing) |
 
 <br />
 

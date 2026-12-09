@@ -93,14 +93,15 @@
 
 ## 5. ♟️ PHALANX : 실시간 온라인 변형 체스
 
-> Unity + Photon PUN 2 기반 1:1 실시간 대전 체스 _(5인 팀 프로젝트)_ <!-- TODO: 동아리명 -->
+> Unity + Photon PUN 2 기반 1:1 실시간 대전 체스 _(게임 개발 동아리 CIEN · 5인 팀 프로젝트)_
 >
 > - 기간 : 2025.07 ~ 2025.08
-> - 핵심 역할 : Photon 멀티플레이 환경 구축, 로비 · 진영 선택, 턴 · 체스 시계 네트워크 동기화, 저장소 관리 (PR 머지 · 충돌 해결)
+> - 핵심 역할 : **Photon 멀티플레이 환경 구축**, 로비 · 진영 선택, **턴 · 체스 시계 네트워크 동기화**, 저장소 관리 (PR 머지 · 충돌 해결)
 > - Language : C#
 > - Skill : Unity, Photon PUN 2 (RPC, Master Client)
+> - 💡 하이라이트 : 상태 변경을 **Master Client 한 곳에서만 처리**하는 구조 위에서 턴 · 시계를 동기화하고, 서버 시간 기준 개선 방향까지 정리
 >
-> [📖 프로젝트 저장소](https://github.com/12grain/2025_tuto_PHALANX)
+> [📖 프로젝트 상세 설명](projects/phalanx.md) · [💻 GitHub 저장소](https://github.com/12grain/2025_tuto_PHALANX) · [🎮 빌드 다운로드](https://github.com/12grain/2025_tuto_PHALANX/releases)
 
 <br />
 

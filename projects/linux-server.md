@@ -11,7 +11,7 @@
 | 인원 | 5명 (KDT 클라우드 보안 과정 팀 프로젝트) |
 | 내 역할 | **Intranet 서버 구축 전담**<br>Nginx 웹 서비스 · Name-based Virtual Host · MariaDB 연동 · firewalld 접근 통제 |
 | 사용 기술 | CentOS Stream 9, Nginx, MariaDB, firewalld, VMware Workstation 16, EVE-NG |
-| 자료 | [📄 구축 보고서](TODO-구글드라이브-링크) |
+| 자료 | [📄 구축 보고서](https://drive.google.com/file/d/1Vil25MG8KZdgN9TdwIN6aHjLnle5pMpR/view?usp=sharing) |
 
 <br />
 
