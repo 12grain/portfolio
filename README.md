@@ -73,7 +73,7 @@
 > - Skill : CentOS Stream 9, Nginx, MariaDB, firewalld, VMware, EVE-NG
 > - 💡 하이라이트 : firewalld 전용 zone으로 **내부망(10.1.0.0/16)만** Intranet에 접근하도록 통제하고, 외부망 PC에서 차단되는 것까지 검증
 >
-> [📖 프로젝트 상세 설명](projects/linux-server.md) · [📄 구축 보고서](TODO-구글드라이브-링크)
+> [📖 프로젝트 상세 설명](projects/linux-server.md) · [📄 구축 보고서](https://drive.google.com/file/d/1Vil25MG8KZdgN9TdwIN6aHjLnle5pMpR/view?usp=sharing)
 
 <br />
 
@@ -86,7 +86,7 @@
 > - Skill : Windows Server 2008 R2 / 2003, IIS, DHCP, DNS, POP3 / SMTP, Cisco IOS (NAT · HSRP), EVE-NG
 > - 💡 하이라이트 : 게이트웨이가 2대(HSRP)인 환경에서 **정적 NAT를 HSRP와 연동**해 외부에서 웹 서버에 접속하지 못하던 문제 해결
 >
-> [📖 프로젝트 상세 설명](projects/windows-server.md) · [📄 구축 보고서](TODO-구글드라이브-링크)
+> [📖 프로젝트 상세 설명](projects/windows-server.md) · [📄 구축 보고서](https://drive.google.com/file/d/1rM9BhMGKCEsOZT_IK7qWK92JdFI4Zek0/view?usp=sharing)
 
 <br />
 
